@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "100793237026",
+    "project_id": "epicare-60e4d",
+    "storage_bucket": "epicare-60e4d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:100793237026:android:ccab907df63c76a281947b",
+        "android_client_info": {
+          "package_name": "com.amgad.epic_care"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTQPVb4ezgJ_fQEuGMjWpcfCeFkmpsjVE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
